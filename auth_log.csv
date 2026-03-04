@@ -1,0 +1,4 @@
+timestamp,username,source_ip,status,device_id
+2026-03-04 10:00:01,admin,192.168.1.50,success,server-01
+2026-03-04 10:05:22,guest,10.0.0.15,failed,workstation-02
+2026-03-04 10:06:00,admin,192.168.1.50,success,db-01

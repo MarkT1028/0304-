@@ -1,0 +1,2 @@
+1.首先先執行generate_data.py產生csv檔案
+2.執行lab_pipeline.py後產生 unified_security_dataset.csv後你就可以確認我的output
